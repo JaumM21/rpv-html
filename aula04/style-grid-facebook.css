@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    width: 100%;
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas:
+     "header header header header"
+     "menu-l timeline timeline menu-r"
+     "menu-l timeline timeline menu-r"
+     "menu-l timeline timeline menu-r"
+     ;  
+     border: 1px solid red;     
+}
+
+#header{
+    grid-area: header;
+    background-color: #d16e35;
+    color: white;
+}
+
+#menu-left{
+    grid-area: menu-l;
+    background-color: #4bffb4;
+}
+
+#content{
+    grid-area: timeline;
+    background-color: #d3c71f;;
+}
+
+#menu-right{
+    grid-area: menu-r;
+    background-color: #2057aa;
+    border-left: 1px solid #ccc;
+    padding: 1rem;
+}
